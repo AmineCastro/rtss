@@ -1,0 +1,5 @@
+{
+  "name": "Gazoil Manager SSP",
+  "description": "Application de gestion de dotation de gazoil pour SSP et les stations SRS régionales.",
+  "requestFramePermissions": []
+}
